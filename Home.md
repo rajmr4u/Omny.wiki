@@ -4,8 +4,9 @@ Welcome to the Project Omny Assignment. This space contains all necessary docume
 Write JAVA code to read the data from 2 sources and consolidate to one.
 
 Constraints
-- Data is hardcoded in code 
-- If there is conflict between source highlight the conflict data elements and not to include conflicted data into consolidated records.
+- If there is a conflict between sources
+     Highlight the conflicted data elements
+     Do NOT include conflicted data in consolidated records
 
 # Source
 Refer the Code section in github or Pull it from https://github.com/rajmr4u/Omny.git
